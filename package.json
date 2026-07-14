@@ -1,0 +1,17 @@
+{
+  "name": "wool-wax-car",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Minimal scaffold for the Wool-wax-car project",
+  "main": "src/index.js",
+  "scripts": {
+    "build": "mkdir -p dist && cp src/index.js dist/bundle.js && echo 'Built to dist/bundle.js'",
+    "start": "node src/index.js",
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "engines": {
+    "node": ">=14"
+  },
+  "author": "",
+  "license": "MIT"
+}
